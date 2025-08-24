@@ -1,0 +1,6 @@
+import random
+
+number_of_lines = random.randint(10, 20)
+
+for i in range(number_of_lines):
+    print("This is line", i+1, "of random code.")
